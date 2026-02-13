@@ -1,0 +1,137 @@
+:root{
+    --White: hsl(0, 0%, 100%);
+    --Stone100: hsl(30, 54%, 90%);
+    --Stone150: hsl(30, 18%, 87%);
+    --Stone600: hsl(30, 10%, 34%);
+    --Stone900: hsl(24, 5%, 18%);
+    --Brown800: hsl(14, 45%, 36%);
+    --Rose800: hsl(332, 51%, 32%);
+    --Rose50: hsl(330, 100%, 98%);
+}
+
+@font-face {
+    font-family: 'Young Serif';
+    src: url('../fonts/young-serif/YoungSerif-Regular.ttf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "outfit";
+    src: url('../fonts/outfit/Outfit-VariableFont_wght.ttf');
+    font-weight: 200;
+
+}
+
+body {
+    margin: 0;
+    background: var(--Stone100);
+}
+
+.page-container {
+    width: 50%;
+    margin: auto;
+    margin-top: 128px;
+    background: var(--White);
+    border-radius: 32px;
+    padding: 42px;
+}
+
+.recipe-container img{
+    width: 100%;
+}
+
+.main-heading{
+    font-family: "Young Serif";
+}
+.recipe-desc{
+    font-family: "outfit";
+
+}
+.preparation-time-container{
+    font-family: "Outfit";
+    font-size: 17px;
+    background-color: var(--Rose50);
+    padding: 20px 0 20px 30px;
+    margin: 25px 0;
+    border-radius: 10px;
+}
+.second-heading{
+    background-color: var(--Rose50);
+    color: var(--Rose800);
+
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.preparation-times{
+
+}
+.preparation-time{
+    margin-bottom: 10px;
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+.third-heading{
+    font-family: "Young Serif";
+    color: var(--Brown800);
+    font-size: 30px;
+}
+.ingredients{
+    font-family: "Outfit";
+    padding: 10px;
+    margin: 10px;
+}
+.ingredients li{
+    margin-bottom: 10px;
+}
+.nutrition-container{
+    margin: 30px 0;
+}
+.third-heading{
+    color: var(--Brown800);
+    font-size: 28px;
+    font-weight: normal;
+    font-family: "Young Serif", serif;
+    margin-bottom: 10px;
+}
+.instruction{
+    margin: 4px;
+    padding: 0px 0 10px 30px;
+}
+.instructions{
+    font-family: "Outfit";
+    margin: 20px;
+    text-align: justify;
+    padding: 0px  0px 0px;
+
+
+}
+.nutrition-desc{
+    font-family: "Outfit";
+}
+
+.ol{
+    font-weight: bold;
+}
+
+.attribution{
+    text-decoration: none;
+
+}
+.nutritional-table {
+    width: 100%;
+    border-collapse: collapse;
+    .nutrition-row:not(:last-child) {
+        border-bottom: 1px solid var(--Brown800);
+    }
+}
+.nutrition-value{
+    color: var(--Brown800);
+    font-weight: bold;
+}
+.nutrition-name, .nutritional-value {
+    padding: 10px;
+    padding-left: 24px;
+    text-align: left;
+}
